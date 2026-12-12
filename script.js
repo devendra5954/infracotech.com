@@ -1,106 +1,130 @@
 
-// FOOTER YEAR
-const yearElement = document.getElementById("year");
+document.addEventListener("DOMContentLoaded", function () {
 
-if (yearElement) {
-  yearElement.textContent = new Date().getFullYear();
-}
+  // FOOTER YEAR
+  const yearElement = document.getElementById("year");
 
-// MOBILE NAVIGATION
-const menuToggle = document.querySelector(".menu-toggle");
-const navLinks = document.querySelector(".nav-links");
+  if (yearElement) {
+    yearElement.textContent = new Date().getFullYear();
+  }
 
-if (menuToggle && navLinks) {
-  menuToggle.addEventListener("click", () => {
-    const isOpen = navLinks.classList.toggle("active");
-    menuToggle.setAttribute("aria-expanded", String(isOpen));
-    menuToggle.setAttribute("aria-label", isOpen ? "Close menu" : "Open menu");
-    menuToggle.textContent = isOpen ? "✕" : "☰";
-  });
+  // MOBILE NAVIGATION
+  const menuToggle = document.querySelector(".menu-toggle");
+  const navLinks = document.querySelector(".nav-links");
 
-  navLinks.querySelectorAll("a").forEach(link => {
-    link.addEventListener("click", () => {
-      navLinks.classList.remove("active");
-      menuToggle.setAttribute("aria-expanded", "false");
-      menuToggle.setAttribute("aria-label", "Open menu");
-      menuToggle.textContent = "☰";
+  if (menuToggle && navLinks) {
+    menuToggle.addEventListener("click", function () {
+      const isOpen = navLinks.classList.toggle("active");
+
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+      menuToggle.setAttribute(
+        "aria-label",
+        isOpen ? "Close menu" : "Open menu"
+      );
+      menuToggle.textContent = isOpen ? "✕" : "☰";
     });
-  });
-}
 
-// HANGING LAMP ON / OFF
-const lampStage = document.getElementById("lampStage");
-const lampToggle = document.getElementById("lampToggle");
-const lampFormPanel = document.getElementById("lampFormPanel");
-const lampMessage = document.getElementById("lampMessage");
+    navLinks.querySelectorAll("a").forEach(function (link) {
+      link.addEventListener("click", function () {
+        navLinks.classList.remove("active");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Open menu");
+        menuToggle.textContent = "☰";
+      });
+    });
+  }
 
-if (lampStage && lampToggle && lampFormPanel) {
-  lampToggle.addEventListener("click", () => {
-    const isOn = lampStage.classList.toggle("lamp-on");
+  // HANGING LAMP ON / OFF
+  const lampStage = document.getElementById("lampStage");
+  const lampToggle = document.getElementById("lampToggle");
+  const lampFormPanel = document.getElementById("lampFormPanel");
+  const lampMessage = document.getElementById("lampMessage");
 
-    lampFormPanel.hidden = !isOn;
-    lampToggle.setAttribute("aria-expanded", String(isOn));
+  if (lampStage && lampToggle && lampFormPanel) {
 
-    if (lampMessage) {
-      lampMessage.textContent = isOn
-        ? "Your IT support form is ready!"
-        : "Pull the chain to get IT support";
-    }
+    // Keep form hidden when page loads
+    lampFormPanel.hidden = true;
 
-    if (isOn) {
-      setTimeout(() => {
-        lampFormPanel.scrollIntoView({
-          behavior: "smooth",
-          block: "nearest"
-        });
-      }, 150);
-    }
-  });
-}
+    lampToggle.addEventListener("click", function () {
 
-// WHATSAPP ENQUIRY FORM
-const supportForm = document.getElementById("supportForm");
+      const isOn = lampStage.classList.toggle("lamp-on");
 
-if (supportForm) {
-  supportForm.addEventListener("submit", function (event) {
-    event.preventDefault();
+      lampFormPanel.hidden = !isOn;
 
-    const name = document.getElementById("customerName").value.trim();
-    const phone = document.getElementById("customerPhone").value.trim();
-    const email = document.getElementById("customerEmail").value.trim();
-    const service = document.getElementById("service").value;
-    const issue = document.getElementById("issue").value.trim();
-    const formStatus = document.getElementById("formStatus");
+      lampToggle.setAttribute("aria-expanded", String(isOn));
 
-    if (!name || !phone || !service || !issue) {
-      formStatus.textContent = "Please fill in all required fields.";
-      return;
-    }
+      if (lampMessage) {
+        lampMessage.textContent = isOn
+          ? "Your IT support form is ready!"
+          : "Pull the chain to switch on the light and open your enquiry form.";
+      }
 
-    const phoneDigits = phone.replace(/\D/g, "");
+      if (isOn) {
+        setTimeout(function () {
+          lampFormPanel.scrollIntoView({
+            behavior: "smooth",
+            block: "nearest"
+          });
+        }, 200);
+      }
 
-    if (phoneDigits.length < 10 || phoneDigits.length > 15) {
-      formStatus.textContent = "Please enter a valid mobile number.";
-      return;
-    }
+    });
+  }
 
-    const message =
-      "Hello InfraCoTech,\n\n" +
-      "I would like to request IT support.\n\n" +
-      "Name: " + name + "\n" +
-      "Mobile: " + phone + "\n" +
-      "Email: " + (email || "Not provided") + "\n" +
-      "Service: " + service + "\n" +
-      "Problem: " + issue + "\n\n" +
-      "Please contact me.";
+  // WHATSAPP ENQUIRY FORM
+  const supportForm = document.getElementById("supportForm");
 
-    const whatsappURL =
-      "https://wa.me/916395555954?text=" +
-      encodeURIComponent(message);
+  if (supportForm) {
 
-    window.open(whatsappURL, "_blank", "noopener,noreferrer");
+    supportForm.addEventListener("submit", function (event) {
 
-    formStatus.textContent =
-      "WhatsApp is opening. Please review your enquiry and press Send.";
-  });
-}
+      event.preventDefault();
+
+      const name = document.getElementById("customerName").value.trim();
+      const phone = document.getElementById("customerPhone").value.trim();
+      const email = document.getElementById("customerEmail").value.trim();
+      const service = document.getElementById("service").value;
+      const issue = document.getElementById("issue").value.trim();
+      const formStatus = document.getElementById("formStatus");
+
+      if (!name || !phone || !service || !issue) {
+        if (formStatus) {
+          formStatus.textContent = "Please fill in all required fields.";
+        }
+        return;
+      }
+
+      const phoneDigits = phone.replace(/\D/g, "");
+
+      if (phoneDigits.length < 10 || phoneDigits.length > 15) {
+        if (formStatus) {
+          formStatus.textContent = "Please enter a valid mobile number.";
+        }
+        return;
+      }
+
+      const message =
+        "Hello InfraCoTech,\n\n" +
+        "I would like to request IT support.\n\n" +
+        "Name: " + name + "\n" +
+        "Mobile: " + phone + "\n" +
+        "Email: " + (email || "Not provided") + "\n" +
+        "Service: " + service + "\n" +
+        "Problem: " + issue + "\n\n" +
+        "Please contact me.";
+
+      const whatsappURL =
+        "https://wa.me/916395555954?text=" +
+        encodeURIComponent(message);
+
+      window.open(whatsappURL, "_blank", "noopener,noreferrer");
+
+      if (formStatus) {
+        formStatus.textContent =
+          "WhatsApp is opening. Please review your enquiry and press Send.";
+      }
+
+    });
+  }
+
+});
