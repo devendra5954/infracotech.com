@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,12 +10,10 @@
   <meta name="keywords" content="InfraCoTech, IT support, Linux server support, Linux server patching, Ansible automation, manual Linux patching, Ubuntu patching, RHEL patching, Amazon Linux, AWS support, Windows Server support, network support, desktop support">
 
   <meta name="author" content="InfraCoTech">
-
   <meta name="theme-color" content="#0b1220">
 
-  <title>Infracotech</title>
+  <title>InfraCoTech</title>
 
-  <!-- InfraCoTech favicon: orange brand symbol only -->
   <link rel="icon" type="image/png" sizes="256x256" href="infracotech-favicon.png">
   <link rel="shortcut icon" href="favicon.ico">
   <link rel="apple-touch-icon" href="infracotech-favicon.png">
@@ -25,23 +24,116 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="style.css">
-  <style>
 
+  <style>
     /* InfraCoTech brand logo */
-    .brand { display:flex; align-items:center; text-decoration:none; }
-    .brand-logo { display:block; width:auto; height:70px; max-width:300px; object-fit:contain; }
-    .dt-footer-logo { display:inline-flex; align-items:center; }
-    .footer-brand-logo { display:block; width:auto; height:56px; max-width:240px; object-fit:contain; }
-    @media(max-width:600px) { .brand-logo { height:48px; max-width:210px; } .footer-brand-logo { height:46px; max-width:205px; } }
-    .founder-profile { display:grid; grid-template-columns:minmax(220px,.8fr) minmax(0,1.4fr); gap:clamp(28px,5vw,64px); align-items:center; margin-top:64px; padding:clamp(22px,4vw,42px); background:#f5f8fc; border:1px solid #e4ebf4; border-radius:24px; box-shadow:0 18px 45px rgba(11,18,32,.07); }
-    .founder-photo-wrap { width:100%; max-width:340px; justify-self:center; overflow:hidden; border-radius:20px; background:#e8eef6; box-shadow:0 14px 34px rgba(11,18,32,.15); }
-    .founder-photo { display:block; width:100%; aspect-ratio:4/5; object-fit:cover; object-position:center 25%; }
-    .founder-details h2 { margin:10px 0 4px; color:#0b1220; font-family:'Manrope',sans-serif; font-size:clamp(28px,4vw,40px); line-height:1.15; }
-    .founder-details h3 { margin:0 0 18px; color:#1769c2; font-size:17px; font-weight:700; }
-    .founder-details .welcome-text { margin:0 0 14px; }
-    @media(max-width:700px) { .founder-profile { grid-template-columns:1fr; gap:26px; margin-top:42px; padding:22px; } .founder-photo-wrap { max-width:260px; } .founder-details { text-align:left; } }
+    .brand {
+      display: flex;
+      align-items: center;
+      text-decoration: none;
+    }
+
+    .brand-logo {
+      display: block;
+      width: auto;
+      height: 70px;
+      max-width: 300px;
+      object-fit: contain;
+    }
+
+    .dt-footer-logo {
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .footer-brand-logo {
+      display: block;
+      width: auto;
+      height: 56px;
+      max-width: 240px;
+      object-fit: contain;
+    }
+
+    @media(max-width:600px) {
+      .brand-logo {
+        height: 48px;
+        max-width: 210px;
+      }
+
+      .footer-brand-logo {
+        height: 46px;
+        max-width: 205px;
+      }
+    }
+
+    .founder-profile {
+      display: grid;
+      grid-template-columns: minmax(220px,.8fr) minmax(0,1.4fr);
+      gap: clamp(28px,5vw,64px);
+      align-items: center;
+      margin-top: 64px;
+      padding: clamp(22px,4vw,42px);
+      background: #f5f8fc;
+      border: 1px solid #e4ebf4;
+      border-radius: 24px;
+      box-shadow: 0 18px 45px rgba(11,18,32,.07);
+    }
+
+    .founder-photo-wrap {
+      width: 100%;
+      max-width: 340px;
+      justify-self: center;
+      overflow: hidden;
+      border-radius: 20px;
+      background: #e8eef6;
+      box-shadow: 0 14px 34px rgba(11,18,32,.15);
+    }
+
+    .founder-photo {
+      display: block;
+      width: 100%;
+      aspect-ratio: 4/5;
+      object-fit: cover;
+      object-position: center 25%;
+    }
+
+    .founder-details h2 {
+      margin: 10px 0 4px;
+      color: #0b1220;
+      font-family: 'Manrope',sans-serif;
+      font-size: clamp(28px,4vw,40px);
+      line-height: 1.15;
+    }
+
+    .founder-details h3 {
+      margin: 0 0 18px;
+      color: #1769c2;
+      font-size: 17px;
+      font-weight: 700;
+    }
+
+    .founder-details .welcome-text {
+      margin: 0 0 14px;
+    }
+
+    @media(max-width:700px) {
+      .founder-profile {
+        grid-template-columns: 1fr;
+        gap: 26px;
+        margin-top: 42px;
+        padding: 22px;
+      }
+
+      .founder-photo-wrap {
+        max-width: 260px;
+      }
+
+      .founder-details {
+        text-align: left;
+      }
+    }
   </style>
-  
+
   <!-- InfraCoTech Website and Organization Schema -->
   <script type="application/ld+json">
   {
@@ -73,7 +165,6 @@
     ]
   }
   </script>
-  
 </head>
 
 <body>
@@ -111,15 +202,12 @@
 
   <!-- HERO SECTION -->
   <section class="hero" id="home">
-
     <div class="hero-glow"></div>
 
     <div class="container">
-
       <div class="hero-grid">
 
         <div class="hero-copy">
-
           <div class="eyebrow">
             <span class="pulse"></span>
             YOUR TRUSTED IT & INFRASTRUCTURE PARTNER
@@ -138,7 +226,6 @@
           </p>
 
           <div class="hero-actions">
-
             <a href="#contact" class="btn btn-primary">
               Get IT Support →
             </a>
@@ -146,11 +233,9 @@
             <a href="tel:+916395555954" class="btn btn-ghost">
               Call Us Now
             </a>
-
           </div>
 
           <div class="trust-row">
-
             <div class="trust-avatars">
               <span>I</span>
               <span>T</span>
@@ -162,13 +247,10 @@
               <br>
               <small>Desktop, Server & Infrastructure Support</small>
             </p>
-
           </div>
-
         </div>
 
         <div class="hero-visual">
-
           <img
             src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=1000&q=85"
             alt="Professional IT infrastructure and technical support">
@@ -193,13 +275,11 @@
             <span class="caption-dot"></span>
             Technology support you can trust
           </div>
-
         </div>
 
       </div>
 
       <div class="hero-bottom">
-
         <span>OUR SUPPORT AREAS</span>
 
         <div>
@@ -208,19 +288,15 @@
           AWS & Cloud <i>•</i>
           Network & Automation
         </div>
-
       </div>
-
     </div>
   </section>
 
   <!-- SERVICES SECTION -->
   <section class="services section-pad" id="services">
-
     <div class="container">
 
       <div class="section-heading">
-
         <div>
           <div class="eyebrow dark-eyebrow">WHAT WE DO</div>
           <h2>Our IT & Infrastructure Services</h2>
@@ -231,12 +307,10 @@
           and infrastructure solutions for individuals
           and businesses.
         </p>
-
       </div>
 
       <div class="service-grid">
 
-        <!-- SERVICE 1 -->
         <article class="service-card">
           <div class="service-icon">💻</div>
           <h3>Desktop & Laptop Support</h3>
@@ -248,7 +322,6 @@
           <a href="#contact">Get help ↗</a>
         </article>
 
-        <!-- SERVICE 2 -->
         <article class="service-card">
           <div class="service-icon">🪟</div>
           <h3>Windows Installation & Support</h3>
@@ -260,7 +333,6 @@
           <a href="#contact">Get help ↗</a>
         </article>
 
-        <!-- SERVICE 3 -->
         <article class="service-card">
           <div class="service-icon">🐧</div>
           <h3>Linux Installation & Support</h3>
@@ -272,7 +344,6 @@
           <a href="#contact">Get help ↗</a>
         </article>
 
-        <!-- SERVICE 4 -->
         <article class="service-card">
           <div class="service-icon">🔄</div>
           <h3>Linux Server Patching & Automation</h3>
@@ -287,7 +358,6 @@
           <a href="#contact">Get help ↗</a>
         </article>
 
-        <!-- SERVICE 5 -->
         <article class="service-card">
           <div class="service-icon">☁️</div>
           <h3>AWS Cloud Support</h3>
@@ -300,7 +370,6 @@
           <a href="#contact">Get help ↗</a>
         </article>
 
-        <!-- SERVICE 6 -->
         <article class="service-card">
           <div class="service-icon">🖥️</div>
           <h3>Windows Server Support</h3>
@@ -312,7 +381,6 @@
           <a href="#contact">Get help ↗</a>
         </article>
 
-        <!-- SERVICE 7 -->
         <article class="service-card">
           <div class="service-icon">🌐</div>
           <h3>Network Support</h3>
@@ -325,7 +393,6 @@
           <a href="#contact">Get help ↗</a>
         </article>
 
-        <!-- SERVICE 8 -->
         <article class="service-card">
           <div class="service-icon">⚙️</div>
           <h3>Software Installation</h3>
@@ -337,7 +404,6 @@
           <a href="#contact">Get help ↗</a>
         </article>
 
-        <!-- SERVICE 9 -->
         <article class="service-card">
           <div class="service-icon">🖨️</div>
           <h3>Printer Support</h3>
@@ -349,7 +415,6 @@
           <a href="#contact">Get help ↗</a>
         </article>
 
-        <!-- SERVICE 10 -->
         <article class="service-card">
           <div class="service-icon">✉️</div>
           <h3>Thunderbird Email Support</h3>
@@ -361,7 +426,6 @@
           <a href="#contact">Get help ↗</a>
         </article>
 
-        <!-- SERVICE 11 -->
         <article class="service-card">
           <div class="service-icon">📄</div>
           <h3>MS Office Support</h3>
@@ -373,7 +437,6 @@
           <a href="#contact">Get help ↗</a>
         </article>
 
-        <!-- SERVICE 12 -->
         <article class="service-card">
           <div class="service-icon">🔧</div>
           <h3>Hardware Diagnosis</h3>
@@ -384,7 +447,6 @@
           <a href="#contact">Get help ↗</a>
         </article>
 
-        <!-- SERVICE 13 -->
         <article class="service-card">
           <div class="service-icon">🛠️</div>
           <h3>System Setup & Configuration</h3>
@@ -396,17 +458,14 @@
         </article>
 
       </div>
-
     </div>
   </section>
 
   <!-- WHY CHOOSE US -->
   <section class="promise section-pad">
-
     <div class="container promise-grid">
 
       <div class="promise-image">
-
         <img
           src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1000&q=85"
           alt="Professional IT and infrastructure workspace">
@@ -415,11 +474,9 @@
           <strong>IT Support Made Simple</strong>
           <span>Clear communication. Practical solutions.</span>
         </div>
-
       </div>
 
       <div class="promise-copy">
-
         <div class="eyebrow dark-eyebrow">
           WHY CHOOSE INFRACOTECH
         </div>
@@ -436,7 +493,6 @@
         </p>
 
         <div class="promise-list">
-
           <div>
             <span>01</span>
             <p>
@@ -468,9 +524,7 @@
               <small>Linux administration with optional Ansible automation.</small>
             </p>
           </div>
-
         </div>
-
       </div>
 
     </div>
@@ -478,11 +532,9 @@
 
   <!-- PRICING SECTION -->
   <section class="pricing section-pad" id="pricing">
-
     <div class="container">
 
       <div class="section-heading">
-
         <div>
           <div class="eyebrow dark-eyebrow">TRANSPARENT PRICING</div>
           <h2>Our Starting Prices</h2>
@@ -493,7 +545,6 @@
           desktop and laptop IT support services.
           Server projects are quoted separately.
         </p>
-
       </div>
 
       <div class="price-grid">
@@ -600,7 +651,6 @@
 
   <!-- CALL TO ACTION -->
   <section class="cta-band">
-
     <div class="container cta-inner">
 
       <div>
@@ -616,16 +666,13 @@
       </a>
 
     </div>
-
   </section>
 
-  <!-- CONTACT SECTION -->
+  <!-- CONTACT SECTION WITH HANGING LAMP -->
   <section class="contact section-pad" id="contact">
-
     <div class="container">
 
       <div class="section-heading">
-
         <div>
           <div class="eyebrow dark-eyebrow">GET IN TOUCH</div>
           <h2>Let's Solve Your IT Problem</h2>
@@ -636,7 +683,6 @@
           Windows Server, AWS, Ansible automation,
           network or other IT support.
         </p>
-
       </div>
 
       <div class="contact-grid">
@@ -687,104 +733,129 @@
 
         </div>
 
-        <!-- ENQUIRY FORM -->
-        <div class="contact-form">
+        <!-- INTERACTIVE HANGING LAMP -->
+        <div class="lamp-support">
 
-          <h3>Send Your IT Support Request</h3>
+          <div class="lamp-stage" id="lampStage">
 
-          <p>
-            Fill in the details below. Your enquiry
-            will open in WhatsApp.
-          </p>
+            <div class="lamp-wire"></div>
 
-          <form id="supportForm">
+            <div class="lamp-shade">
+              <div class="lamp-shade-inner"></div>
+              <div class="lamp-bulb"></div>
+            </div>
 
-            <label for="customerName">Your Name</label>
-            <input
-              type="text"
-              id="customerName"
-              name="customerName"
-              placeholder="Enter your full name"
-              required>
+            <div class="lamp-light"></div>
 
-            <label for="customerPhone">Phone Number</label>
-            <input
-              type="tel"
-              id="customerPhone"
-              name="customerPhone"
-              placeholder="Enter your phone number"
-              required>
+            <div class="lamp-pull-area">
+              <div class="lamp-chain"></div>
 
-            <label for="service">Select Service</label>
+              <button
+                type="button"
+                class="lamp-pull"
+                id="lampToggle"
+                aria-label="Pull lamp chain to turn light on or off"
+                aria-expanded="false">
+                <span class="lamp-pull-knob"></span>
+              </button>
+            </div>
 
-            <select id="service" name="service" required>
+            <div class="lamp-message" id="lampMessage">
+              <strong>Need IT Support?</strong>
+              <p>Pull the chain to switch on the light and open your enquiry form.</p>
+            </div>
 
-              <option value="">Choose a service</option>
+            <!-- ENQUIRY FORM: HIDDEN UNTIL LAMP IS SWITCHED ON -->
+            <div class="lamp-form-panel" id="lampFormPanel" hidden>
 
-              <option>Desktop & Laptop Support</option>
+              <h3>Send Your IT Support Request</h3>
 
-              <option>Windows Installation & Support</option>
+              <p>
+                Tell us what you need help with.
+                Your enquiry will open in WhatsApp.
+              </p>
 
-              <option>Linux Installation & Support</option>
+              <form id="supportForm">
 
-              <option>Linux Server Patching (Manual - Without Ansible)</option>
+                <label for="customerName">Your Name</label>
+                <input
+                  type="text"
+                  id="customerName"
+                  name="customerName"
+                  placeholder="Enter your full name"
+                  autocomplete="name"
+                  required>
 
-              <option>Linux Server Patching (Ansible Automation)</option>
+                <label for="customerPhone">Phone Number</label>
+                <input
+                  type="tel"
+                  id="customerPhone"
+                  name="customerPhone"
+                  placeholder="Enter your phone number"
+                  autocomplete="tel"
+                  required>
 
-              <option>AWS Cloud Support</option>
+                <label for="customerEmail">Email Address (Optional)</label>
+                <input
+                  type="email"
+                  id="customerEmail"
+                  name="customerEmail"
+                  placeholder="Enter your email address"
+                  autocomplete="email">
 
-              <option>Windows Server Support</option>
+                <label for="service">Select Service</label>
 
-              <option>Network Support</option>
+                <select id="service" name="service" required>
+                  <option value="">Choose a service</option>
+                  <option>Desktop & Laptop Support</option>
+                  <option>Windows Installation & Support</option>
+                  <option>Linux Installation & Support</option>
+                  <option>Linux Server Patching (Manual - Without Ansible)</option>
+                  <option>Linux Server Patching (Ansible Automation)</option>
+                  <option>AWS Cloud Support</option>
+                  <option>Windows Server Support</option>
+                  <option>Network Support</option>
+                  <option>Software Installation</option>
+                  <option>Printer Support</option>
+                  <option>Thunderbird Email Support</option>
+                  <option>MS Office Support</option>
+                  <option>Hardware Diagnosis</option>
+                  <option>System Setup & Configuration</option>
+                  <option>Other IT Support</option>
+                </select>
 
-              <option>Software Installation</option>
+                <label for="issue">Describe Your Problem</label>
 
-              <option>Printer Support</option>
+                <textarea
+                  id="issue"
+                  name="issue"
+                  rows="5"
+                  placeholder="Tell us about your IT or server problem..."
+                  required></textarea>
 
-              <option>Thunderbird Email Support</option>
+                <button type="submit" class="btn btn-primary form-submit">
+                  Send Enquiry on WhatsApp →
+                </button>
 
-              <option>MS Office Support</option>
+                <p class="form-note">
+                  WhatsApp will open with your enquiry details.
+                  Review the message and press Send.
+                </p>
 
-              <option>Hardware Diagnosis</option>
+                <p id="formStatus" class="form-status"></p>
 
-              <option>System Setup & Configuration</option>
+              </form>
+            </div>
 
-              <option>Other IT Support</option>
-
-            </select>
-
-            <label for="issue">Describe Your Problem</label>
-
-            <textarea
-              id="issue"
-              name="issue"
-              rows="5"
-              placeholder="Tell us about your IT or server problem..."
-              required></textarea>
-
-            <button type="submit" class="btn btn-primary form-submit">
-              Send Enquiry on WhatsApp →
-            </button>
-
-            <p class="form-note">
-              WhatsApp will open with your enquiry details.
-              Review the message and press Send.
-            </p>
-
-            <p id="formStatus" class="form-status"></p>
-
-          </form>
-
+          </div>
         </div>
 
       </div>
-
     </div>
   </section>
 
   <!-- FOOTER -->
   <footer class="dt-footer">
-
     <div class="dt-footer-container">
 
       <div class="dt-footer-grid">
@@ -811,7 +882,6 @@
 
         <!-- SERVICES -->
         <div class="dt-footer-column">
-
           <h3>Our Services</h3>
 
           <ul>
@@ -825,12 +895,10 @@
             <li><a href="#services">Network Support</a></li>
             <li><a href="#services">Printer Support</a></li>
           </ul>
-
         </div>
 
         <!-- COMPANY LINKS -->
         <div class="dt-footer-column">
-
           <h3>Company</h3>
 
           <ul>
@@ -841,19 +909,15 @@
             <li><a href="#contact">Get a Quote</a></li>
             <li><a href="#contact">Contact Us</a></li>
           </ul>
-
         </div>
 
         <!-- CONTACT INFORMATION -->
         <div class="dt-footer-column dt-footer-contact">
-
           <h3>Contact Us</h3>
 
           <p>
             <span>☎</span>
-            <a href="tel:+916395555954">
-              +91 63955 55954
-            </a>
+            <a href="tel:+916395555954">+91 63955 55954</a>
           </p>
 
           <p>
@@ -881,14 +945,12 @@
              target="_blank" rel="noopener">
             Chat With Us →
           </a>
-
         </div>
 
       </div>
 
       <!-- BOTTOM FOOTER -->
       <div class="dt-footer-bottom">
-
         <p>
           © <span id="year"></span> InfraCoTech.
           All Rights Reserved.
@@ -899,11 +961,9 @@
           <a href="#services">Services</a>
           <a href="#contact">Contact</a>
         </div>
-
       </div>
 
     </div>
-
   </footer>
 
   <script src="script.js"></script>
