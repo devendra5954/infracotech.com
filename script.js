@@ -34,23 +34,20 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 
-  // HANGING LAMP ON / OFF
+    // HANGING LAMP ON / OFF
   const lampStage = document.getElementById("lampStage");
   const lampToggle = document.getElementById("lampToggle");
+  const lampPullArea = document.querySelector(".lamp-pull-area");
   const lampFormPanel = document.getElementById("lampFormPanel");
   const lampMessage = document.getElementById("lampMessage");
 
-  if (lampStage && lampToggle && lampFormPanel) {
-
-    // Keep form hidden when page loads
+  if (lampStage && lampToggle && lampPullArea && lampFormPanel) {
     lampFormPanel.hidden = true;
 
-    lampToggle.addEventListener("click", function () {
-
+    function toggleLamp() {
       const isOn = lampStage.classList.toggle("lamp-on");
 
       lampFormPanel.hidden = !isOn;
-
       lampToggle.setAttribute("aria-expanded", String(isOn));
 
       if (lampMessage) {
@@ -67,8 +64,10 @@ document.addEventListener("DOMContentLoaded", function () {
           });
         }, 200);
       }
+    }
 
-    });
+    // Chain aur button dono par click se lamp toggle hoga
+    lampPullArea.addEventListener("click", toggleLamp);
   }
 
   // WHATSAPP ENQUIRY FORM
